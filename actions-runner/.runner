@@ -1,0 +1,11 @@
+﻿{
+  "agentId": 2,
+  "agentName": "LAPTOP-THA1PHB0",
+  "poolId": 1,
+  "poolName": "Default",
+  "serverUrl": "https://pipelinesghubeus9.actions.githubusercontent.com/bdbwVOGBMAZjtfZwoXQPr1lEnKIOljfFXEm8KO0IHVkGnNPkBP/",
+  "gitHubUrl": "https://github.com/Moon-dev06/bio-vanta-kube-local",
+  "workFolder": "_work",
+  "useV2Flow": true,
+  "serverUrlV2": "https://broker.actions.githubusercontent.com/"
+}

@@ -1,0 +1,12 @@
+﻿{
+  "repositoryName": "Moon-dev06/bio-vanta-kube-local",
+  "pipelineDirectory": "bio-vanta-kube-local",
+  "workspaceDirectory": "bio-vanta-kube-local\\bio-vanta-kube-local",
+  "repositories": {
+    "Moon-dev06/bio-vanta-kube-local": {
+      "repositoryPath": "bio-vanta-kube-local\\bio-vanta-kube-local",
+      "lastRunOn": "02/15/2026 16:51:11 +07:00"
+    }
+  },
+  "lastRunOn": "02/15/2026 16:51:11 +07:00"
+}
